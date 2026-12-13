@@ -2,7 +2,6 @@
 
 [![tests](https://github.com/Shan091/sales_agent/actions/workflows/tests.yml/badge.svg)](https://github.com/Shan091/sales_agent/actions/workflows/tests.yml)
 
-**Razorpay AI Buildathon · Track 01 — AI Growth & Agentic Commerce**
 
 A WhatsApp agent that runs an entire smart-home sale by itself: it discovers what you need, answers
 technical questions from a real product catalogue, recommends and upsells, **builds a priced itemised
